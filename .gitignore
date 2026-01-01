@@ -36,3 +36,6 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### Rapprt ###
+Rapport_AOP_AspectJ_vs_Spring.tex
